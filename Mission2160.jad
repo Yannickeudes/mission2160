@@ -1,0 +1,8 @@
+MIDlet-Jar-URL: Mission2160.jar
+MIDlet-Jar-Size: 13132
+MIDlet-Name: MISSION 2160
+MIDlet-Version: 1.0.0
+MIDlet-Vendor: Mission2160
+MIDlet-Icon: /icon.png
+MIDlet-Description: Arcade top-down pour IT2160 - 128x160
+MIDlet-1: MISSION 2160, /icon.png, mission2160.Mission2160MIDlet

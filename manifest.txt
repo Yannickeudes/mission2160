@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Created-By: Mission2160 Build
+MIDlet-Vendor: Mission2160
+MIDlet-Version: 1.0.0
+MIDlet-1: MISSION 2160, /icon.png, mission2160.Mission2160MIDlet
+MIDlet-Icon: /icon.png
+MIDlet-Name: MISSION 2160
+MicroEdition-Profile: MIDP-2.0
+MicroEdition-Configuration: CLDC-1.1
